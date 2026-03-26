@@ -1,0 +1,8 @@
+import{useState , useMemo} from "react";
+function App(){
+    const[number,setNumber]=useState(0);
+    const double =useMemo(()=> {
+        console.log("Calculating...");
+        return 
+    })
+}
